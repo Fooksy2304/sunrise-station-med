@@ -130,6 +130,11 @@
     belt: ClothingBeltBlueShieldWebbingFilled
 
 - type: loadout
+  id: SunriseLoadoutSunriseManualKungFuDragon
+  inhand:
+  - SunriseManualKungFuDragon
+
+- type: loadout
   id: BlueshieldLecterMk2
   inhand:
   - WeaponRifleLecterMk2
@@ -153,7 +158,7 @@
 - type: loadout
   id: BlueshieldAsh12
   inhand:
-  - Ash12Box
+  - SunriseAsh13Box
   effects:
   - !type:GroupLoadoutEffect
     proto: MisterBlueShit50
